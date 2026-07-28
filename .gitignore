@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/
+liquid_train_data/
+test_input/
+
+# Outputs
+out/
+out_new/
+train_logs/
+wandb/
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Stable Diffusion weights
+stable-diffusion-2-1-base/
+
+# Temporary
+*.log
